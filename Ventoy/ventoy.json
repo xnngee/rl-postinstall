@@ -1,0 +1,17 @@
+{
+    "auto_install":[
+		{
+            "image": "/ISO/ROSA.CHROME.PLASMA5.12.6.x86_64.iso",
+            "template":[
+				"/Ventoy/auto_rosa_kickstart.cfg"
+            ]
+        }
+    ],
+    "conf_replace":[
+		{
+            "iso": "/ISO/ROSA.CHROME.PLASMA5.12.6.x86_64.iso",
+            "org": "/EFI/BOOT/grub.cfg",
+            "new": "/Ventoy/grub.cfg"
+        }
+    ]
+}
